@@ -1,0 +1,92 @@
+body {
+  background-color: #000000;
+  font-family: 'Courier New', monospace;
+  color: #4dcc7a;
+  display: flex;
+  justify-content: center;
+}
+
+#principal {
+  width: 320px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: #0a0a0a;
+  border: 2px solid #4dcc7a;
+}
+
+h1 {
+  color: #4dcc7a;
+  text-transform: uppercase;
+  border-bottom: 1px dashed #4dcc7a;
+  padding-bottom: 10px;
+  text-align: center;
+  font-size: 18px;
+}
+
+.botones {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.btn {
+  padding: 15px;
+  font-family: 'Courier New', monospace;
+  font-size: 18px;
+  border: 1px solid #4dcc7a;
+  cursor: pointer;
+}
+
+.numero {
+  background-color: #0d0d0d;
+  color: #4dcc7a;
+}
+
+.numero:hover {
+  background-color: #113311;
+}
+
+.operacion {
+  background-color: #1a3d24;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+.operacion:hover {
+  background-color: #4dcc7a;
+  color: #000000;
+}
+
+#pantalla {
+  background-color: #000000;
+  color: #4dcc7a;
+  font-family: 'Courier New', monospace;
+  font-size: 28px;
+  text-align: right;
+  padding: 15px 10px;
+  border: 1px solid #4dcc7a;
+  margin-top: 10px;
+  overflow-x: auto;
+  white-space: nowrap;
+}
+
+.limpiar {
+  background-color: #660000;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+.limpiar:hover {
+  background-color: #ff3333;
+}
+
+.igual {
+  background-color: #4dcc7a;
+  color: #000000;
+  font-weight: bold;
+}
+
+.igual:hover {
+  background-color: #ffffff;
+}
